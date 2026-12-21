@@ -2,6 +2,23 @@
 
 A full-stack collaborative task management web application built with the MERN stack (MongoDB, Express.js, React, Node.js). Teams can create projects, assign tasks, and track progress in real-time.
 
+## Screenshots
+
+| Dashboard | Kanban board |
+|---|---|
+| ![Dashboard](docs/dashboard.png) | ![Kanban board](docs/kanban-board.png) |
+
+| Project details | Projects |
+|---|---|
+| ![Project details](docs/project-details.png) | ![Projects](docs/projects.png) |
+
+<details>
+<summary><b>Login page</b> (click to expand)</summary>
+
+![Login](docs/login.png)
+
+</details>
+
 ## Features
 
 - **User Authentication** — Signup/Login with JWT-based secure authentication
